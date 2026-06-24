@@ -102,8 +102,4 @@ This project helped develop skills in:
 * Dashboard using Streamlit
 * Recommendation engine for creator discovery
 
-## Author
 
-Saurabh Jain
-
-MSc IT Student | Data Science Aspirant
