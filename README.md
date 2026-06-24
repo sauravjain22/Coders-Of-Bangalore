@@ -4,6 +4,8 @@
 
 Coders Of Bangalore is a Python-based data analysis project that extracts, cleans, structures, and analyzes social media profile data from Bangalore's tech community.
 
+Note: This project dont use any fancy libraries like Numpy,pandas etc , cocnepts are purely python based.
+
 The project transforms raw profile information into structured JSON data and performs exploratory analysis to discover insights such as top creators, most followed accounts, posting activity, and community categories.
 
 ## Features
